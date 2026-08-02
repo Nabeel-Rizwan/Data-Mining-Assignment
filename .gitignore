@@ -1,0 +1,24 @@
+# OS generated files
+.DS_Store
+
+# Raw raw heavy dataset input files
+*.tsv
+*.vec
+*.pkl
+*.parquet
+*.h5
+*.hd5
+*.zip
+*.tar
+*.gz
+
+# Data text files (excluding requirements.txt)
+*.txt
+!requirements.txt
+
+# Python / Environment files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
